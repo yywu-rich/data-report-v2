@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "售后运营数据周报",
-    "lastUpdated": "2026-12-03T09:25:04.653Z",
+    "lastUpdated": "2026-12-03T09:26:36.123Z",
     "weekDefinition": "周五至下周四",
     "fields": {
       "phoneCalls": "呼入量",
@@ -38,7 +38,8 @@
           "cmsa": 67,
           "selfResolved": 355
         },
-        "accumulatedP1": 148
+        "accumulatedP1": 148,
+        "wechatSessions": 2410
       },
       "yoy": {
         "label": "25年(11.21-11.27)",
