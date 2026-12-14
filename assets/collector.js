@@ -906,9 +906,14 @@
     }
 
     const dates = tsAnalyticsReadDate();
-    const startDate = new Date(dates.start + 'T00:00:00');
-    const endDate = new Date(dates.end + 'T23:59:59');
-    if (startDate > endDate) throw new Error('开始日期不能晚于结束日期。');
+    const startDate = parseIsoDate(dates.start, false);
+    const endDate = parseIsoDate(dates.end, true);
+    const expectedEnd = startDate && new Date(startDate);
+    if (expectedEnd) expectedEnd.setDate(expectedEnd.getDate() + 6);
+    if (!startDate || !endDate || fmtIsoDate(startDate) !== dates.start ||
+        startDate.getDay() !== 5 || fmtIsoDate(expectedEnd) !== dates.end) {
+      throw new Error(`二线周报需选择周五至下周四。当前日期为 ${dates.start} 至 ${dates.end}，请核对两个日期的年份并刷新数据。`);
+    }
 
     const data = tsAnalyticsParseData();
     const weekId = `${endDate.getFullYear()}-w${pad(isoWeek(endDate))}`;
@@ -939,6 +944,10 @@
       current: data,
       yoy: {}
     };
+    const existing = json.weeks.find((week) => week.id === weekId);
+    if (existing && (existing.startDate !== dates.start || existing.endDate !== dates.end)) {
+      throw new Error(`所选日期与已有周报 ${existing.startDate} 至 ${existing.endDate} 冲突，已停止写入。`);
+    }
     mergeWeekEntry(json, weekEntry);
     json.weeks.sort((a, b) => (b.startDate || '').localeCompare(a.startDate || ''));
     json.meta.lastUpdated = new Date().toISOString();
