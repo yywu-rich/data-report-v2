@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "售后运营数据周报",
-    "lastUpdated": "2026-12-07T01:36:44.999Z",
+    "lastUpdated": "2026-12-14T01:31:57.160Z",
     "weekDefinition": "周五至下周四",
     "fields": {
       "phoneCalls": "呼入量",
@@ -19,6 +19,43 @@
     }
   },
   "weeks": [
+    {
+      "id": "2026-w50",
+      "label": "26年(12.04-12.10)",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-10",
+      "tags": [],
+      "current": {
+        "p1Orders": 10,
+        "securityIssues": 104,
+        "wechatOrders": 522,
+        "wechatP4Orders": 361,
+        "firstLineOrders": 826,
+        "firstLineResolveRate": 0.2288,
+        "firstLineBreakdown": {
+          "csTotal": 749,
+          "csInvalid": 2,
+          "cmsa": 79,
+          "selfResolved": 189
+        },
+        "accumulatedP1": 174
+      },
+      "yoy": {
+        "label": "25年(12.05-12.11)",
+        "p1Orders": 4,
+        "securityIssues": 91,
+        "wechatOrders": 362,
+        "wechatP4Orders": 186,
+        "firstLineOrders": 741,
+        "firstLineResolveRate": 0.4089,
+        "firstLineBreakdown": {
+          "csTotal": 691,
+          "csInvalid": 9,
+          "cmsa": 59,
+          "selfResolved": 303
+        }
+      }
+    },
     {
       "id": "2026-w49",
       "label": "26年(11.27-12.03)",
