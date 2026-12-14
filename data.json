@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "售后运营数据周报",
-    "lastUpdated": "2026-12-14T01:41:29.095Z",
+    "lastUpdated": "2026-12-14T01:41:39.744Z",
     "weekDefinition": "周五至下周四",
     "fields": {
       "phoneCalls": "呼入量",
@@ -19,48 +19,6 @@
     }
   },
   "weeks": [
-    {
-      "id": "2026-w44",
-      "label": "26年(10.23-10.29)",
-      "startDate": "2026-10-23",
-      "endDate": "2026-10-29",
-      "tags": [],
-      "current": {
-        "p1Orders": 6,
-        "securityIssues": 155,
-        "wechatOrders": 564,
-        "wechatP4Orders": 395,
-        "firstLineOrders": 893,
-        "firstLineResolveRate": 0.4647,
-        "firstLineBreakdown": {
-          "csTotal": 839,
-          "csInvalid": 9,
-          "cmsa": 63,
-          "selfResolved": 415
-        },
-        "accumulatedP1": 134,
-        "secondLineOrders": 448,
-        "secondLineResolveRate": 0.786,
-        "wechatSessions": 1916,
-        "phoneCalls": 335,
-        "phoneConnectRate": 0.71
-      },
-      "yoy": {
-        "label": "25年(10.24-10.30)",
-        "p1Orders": 6,
-        "securityIssues": 97,
-        "wechatOrders": 396,
-        "wechatP4Orders": 214,
-        "firstLineOrders": 751,
-        "firstLineResolveRate": 0.4208,
-        "firstLineBreakdown": {
-          "csTotal": 713,
-          "csInvalid": 7,
-          "cmsa": 45,
-          "selfResolved": 316
-        }
-      }
-    },
     {
       "id": "2026-w43",
       "label": "26年(10.16-10.22)",
@@ -2535,6 +2493,48 @@
         },
         "secondLineOrders": null,
         "secondLineResolveRate": null
+      }
+    },
+    {
+      "id": "2026-w44",
+      "label": "25年(10.24-10.29)",
+      "startDate": "2025-10-24",
+      "endDate": "2026-10-29",
+      "tags": [],
+      "current": {
+        "p1Orders": 6,
+        "securityIssues": 155,
+        "wechatOrders": 564,
+        "wechatP4Orders": 395,
+        "firstLineOrders": 893,
+        "firstLineResolveRate": 0.4647,
+        "firstLineBreakdown": {
+          "csTotal": 839,
+          "csInvalid": 9,
+          "cmsa": 63,
+          "selfResolved": 415
+        },
+        "accumulatedP1": 134,
+        "secondLineOrders": 24922,
+        "secondLineResolveRate": 0.837,
+        "wechatSessions": 1916,
+        "phoneCalls": 335,
+        "phoneConnectRate": 0.71
+      },
+      "yoy": {
+        "label": "25年(10.24-10.30)",
+        "p1Orders": 6,
+        "securityIssues": 97,
+        "wechatOrders": 396,
+        "wechatP4Orders": 214,
+        "firstLineOrders": 751,
+        "firstLineResolveRate": 0.4208,
+        "firstLineBreakdown": {
+          "csTotal": 713,
+          "csInvalid": 7,
+          "cmsa": 45,
+          "selfResolved": 316
+        }
       }
     },
     {
